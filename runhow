@@ -1,0 +1,19 @@
+Docker Desktop:
+
+Open your container multi-container-app-mongo-1
+Click Exec
+Run:
+
+
+mongosh
+
+
+ show dbs
+| use your_database_name
+| show collections
+| db.users.find().pretty()
+
+
+use giftshop
+show collections
+db.users.find().pretty()
